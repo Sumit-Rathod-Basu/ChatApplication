@@ -1,0 +1,1 @@
+<a class="navbar-brand" href="index.jsp">Chat Application</a>
